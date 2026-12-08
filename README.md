@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/Suirobot/office-one-liner-makefun/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
 [![reward](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/Suirobot/office-one-liner-makefun/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
 
-A tiny TypeScript program that writes one original office one-liner to /output/entry.txt: a team escapes the team-building escape room in nine minutes, so HR locks a second door and calls it their stretch goal.
+A tiny TypeScript program that writes one original office one-liner to /output/entry.txt: a team solves the team-building escape room in nine minutes, HR rules that too fast to count as bonding, and a second door gets locked — their stretch goal.
 
 ## Run it
 
