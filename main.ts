@@ -11,13 +11,14 @@ import { dirname } from "node:path";
 const OUT = "/output/entry.txt";
 
 // The joke, beat by beat: a team-building escape room the team
-// solves suspiciously fast first, then HR's response — a second
-// locked door — and the deadpan reframe of the whole thing as
-// career development in the last two words.
+// solves suspiciously fast first, then HR's verdict — nine
+// minutes is too fast to count as bonding — which earns the
+// second locked door, reframed in the last two words as career
+// development.
 const PARTS = [
-  "We escaped the team-building escape room in nine minutes,",
-  "so HR locked a second door",
-  "and called it our stretch goal.",
+  "We solved the team-building escape room in nine minutes,",
+  "so HR said that was too fast to count as bonding",
+  "and locked a second door: our stretch goal.",
 ];
 const LINE = PARTS.join(" ");
 
